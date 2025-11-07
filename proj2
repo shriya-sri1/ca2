@@ -1,0 +1,46 @@
+<html>
+<head>
+<title>Restaurant Website</title>
+</head>
+
+<body bgcolor="mistyrose" text="black">
+
+<h1 align="center" style="color:darkred;">Tasty Bites Restaurant</h1>
+<h3 align="center">Delicious Food, Cozy Ambience!</h3>
+<hr>
+
+<h2 style="color:brown;">Our Menu</h2>
+<p><b>Starters:</b> Veg Soup, Paneer Tikka, Spring Rolls</p>
+<p><b>Main Course:</b> Butter Chicken, Veg Biryani, Dal Makhani</p>
+<p><b>Desserts:</b> Gulab Jamun, Ice Cream, Chocolate Cake</p>
+
+<h2 style="color:green;">Table Reservation</h2>
+<form>
+Name: <input type="text"><br><br>
+Email: <input type="text"><br><br>
+Date: <input type="date"><br><br>
+Time: <input type="time"><br><br>
+Guests:
+<select>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4+</option>
+</select><br><br>
+<input type="submit" value="Reserve Table">
+</form>
+
+<h2 style="color:blue;">Customer Reviews</h2>
+<p>"Amazing food and quick service!" - Rohan</p>
+<p>"Loved the ambience and taste." - Priya</p>
+<p>"Best place for family dinners." - Ankit</p>
+
+<h2 style="color:orange;">Gallery</h2>
+<img src="food1.jpg" width="200" height="120">
+<img src="food2.jpg" width="200" height="120">
+<img src="food3.jpg" width="200" height="120">
+
+<hr>
+
+</body>
+</html>
